@@ -1,0 +1,364 @@
+[0.107s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--merge-install']
+[0.107s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=True, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74138b571d80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74138b571720>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74138b571720>>, mixin_verb=('build',))
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.145s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/master26/ros_work'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extensions ['ignore']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extensions ['cmake', 'python']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extension 'cmake'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extension 'python'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extensions ['python_setup_py']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(diagrams) by extension 'python_setup_py'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extensions ['ignore']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extensions ['cmake', 'python']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extension 'cmake'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/c4_gui_pkg) by extension 'python'
+[0.149s] DEBUG:colcon.colcon_core.package_identification:Package 'src/c4_gui_pkg' with type 'cmake' and name 'c4_gui_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator) by extensions ['ignore']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator) ignored
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_controls) by extensions ['ignore']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_controls) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_controls) ignored
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extensions ['ignore']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4) by extension 'python'
+[0.150s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_c4' with type 'cmake' and name 'ros_c4'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extensions ['ignore']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extensions ['cmake', 'python']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extension 'cmake'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4arm) by extension 'python'
+[0.151s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_c4arm' with type 'cmake' and name 'ros_c4arm'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extensions ['ignore']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extensions ['cmake', 'python']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extension 'cmake'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4cv) by extension 'python'
+[0.152s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_c4cv' with type 'cmake' and name 'ros_c4cv'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extensions ['ignore']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extensions ['colcon_pkg']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extensions ['cmake', 'python']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extension 'cmake'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4gameplay) by extension 'python'
+[0.153s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_c4gameplay' with type 'cmake' and name 'ros_c4gameplay'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extensions ['ignore']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extension 'colcon_meta'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extensions ['cmake', 'python']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extension 'cmake'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_c4msgs) by extension 'python'
+[0.154s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_c4msgs' with type 'cmake' and name 'ros_c4msgs'
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.175s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.175s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.176s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/master26/ros_work/install
+[0.177s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 29 installed packages in /home/master26/interbotix_ws/install
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'ros_c4msgs' build argument 'cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'ros_c4msgs' build argument 'cmake_target' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'ros_c4msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'ros_c4msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'ros_c4msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'ros_c4msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.180s] DEBUG:colcon.colcon_core.verb:Building package 'ros_c4msgs' with the following arguments: {'build_base': '/home/master26/ros_work/build/ros_c4msgs', 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/master26/ros_work/install', 'merge_install': True, 'path': '/home/master26/ros_work/src/ros_c4msgs', 'symlink_install': False, 'test_result_base': None}
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'c4_gui_pkg' build argument 'cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'c4_gui_pkg' build argument 'cmake_target' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'c4_gui_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'c4_gui_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'c4_gui_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'c4_gui_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'c4_gui_pkg' with the following arguments: {'build_base': '/home/master26/ros_work/build/c4_gui_pkg', 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/master26/ros_work/install', 'merge_install': True, 'path': '/home/master26/ros_work/src/c4_gui_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4' build argument 'cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4' build argument 'cmake_target' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'ros_c4' with the following arguments: {'build_base': '/home/master26/ros_work/build/ros_c4', 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/master26/ros_work/install', 'merge_install': True, 'path': '/home/master26/ros_work/src/ros_c4', 'symlink_install': False, 'test_result_base': None}
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4arm' build argument 'cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4arm' build argument 'cmake_target' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4arm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4arm' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4arm' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4arm' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'ros_c4arm' with the following arguments: {'build_base': '/home/master26/ros_work/build/ros_c4arm', 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/master26/ros_work/install', 'merge_install': True, 'path': '/home/master26/ros_work/src/ros_c4arm', 'symlink_install': False, 'test_result_base': None}
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4cv' build argument 'cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4cv' build argument 'cmake_target' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4cv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4cv' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4cv' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'ros_c4cv' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'ros_c4cv' with the following arguments: {'build_base': '/home/master26/ros_work/build/ros_c4cv', 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/master26/ros_work/install', 'merge_install': True, 'path': '/home/master26/ros_work/src/ros_c4cv', 'symlink_install': False, 'test_result_base': None}
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'ros_c4gameplay' build argument 'cmake_args' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'ros_c4gameplay' build argument 'cmake_target' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'ros_c4gameplay' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'ros_c4gameplay' build argument 'cmake_clean_cache' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'ros_c4gameplay' build argument 'cmake_clean_first' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'ros_c4gameplay' build argument 'cmake_force_configure' from command line to 'False'
+[0.182s] DEBUG:colcon.colcon_core.verb:Building package 'ros_c4gameplay' with the following arguments: {'build_base': '/home/master26/ros_work/build/ros_c4gameplay', 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/master26/ros_work/install', 'merge_install': True, 'path': '/home/master26/ros_work/src/ros_c4gameplay', 'symlink_install': False, 'test_result_base': None}
+[0.182s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.184s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.184s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/master26/ros_work/src/ros_c4msgs'
+[0.186s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.186s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.186s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4msgs': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4msgs -- -j6 -l6
+[0.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4msgs' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4msgs -- -j6 -l6
+[0.621s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4msgs': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4msgs
+[0.682s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_c4msgs)
+[0.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4msgs' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4msgs
+[0.685s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake module files
+[0.685s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake config files
+[0.686s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4msgs', 'cmake_prefix_path')
+[0.686s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4msgs/hook/cmake_prefix_path.ps1'
+[0.687s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4msgs/hook/cmake_prefix_path.dsv'
+[0.688s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4msgs/hook/cmake_prefix_path.sh'
+[0.688s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib'
+[0.689s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4msgs', 'ld_library_path_lib')
+[0.689s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4msgs/hook/ld_library_path_lib.ps1'
+[0.689s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4msgs/hook/ld_library_path_lib.dsv'
+[0.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4msgs/hook/ld_library_path_lib.sh'
+[0.690s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.690s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/pkgconfig/ros_c4msgs.pc'
+[0.691s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/python3.10/site-packages'
+[0.691s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.691s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4msgs/package.ps1'
+[0.692s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/master26/ros_work/install/share/ros_c4msgs/package.dsv'
+[0.693s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4msgs/package.sh'
+[0.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4msgs/package.bash'
+[0.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4msgs/package.zsh'
+[0.695s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/master26/ros_work/install/share/colcon-core/packages/ros_c4msgs)
+[0.695s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/master26/ros_work/src/c4_gui_pkg'
+[0.695s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.695s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.699s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/master26/ros_work/src/ros_c4'
+[0.699s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.699s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.702s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/master26/ros_work/src/ros_c4arm'
+[0.702s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.702s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.705s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/master26/ros_work/src/ros_c4cv'
+[0.706s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.706s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.710s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/master26/ros_work/src/ros_c4gameplay'
+[0.710s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.710s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.718s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/c4_gui_pkg': /usr/bin/cmake --build /home/master26/ros_work/build/c4_gui_pkg -- -j6 -l6
+[0.720s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4 -- -j6 -l6
+[0.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4arm': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+[0.728s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4cv': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4cv -- -j6 -l6
+[0.743s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4gameplay': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4gameplay -- -j6 -l6
+[0.775s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/c4_gui_pkg' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/c4_gui_pkg -- -j6 -l6
+[0.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/c4_gui_pkg': /usr/bin/cmake --install /home/master26/ros_work/build/c4_gui_pkg
+[0.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4 -- -j6 -l6
+[0.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4
+[0.790s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+[0.792s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4arm': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm
+[0.795s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(c4_gui_pkg)
+[0.795s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake module files
+[0.796s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake config files
+[0.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/c4_gui_pkg' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/c4_gui_pkg
+[0.797s] Level 1:colcon.colcon_core.shell:create_environment_hook('c4_gui_pkg', 'cmake_prefix_path')
+[0.797s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/c4_gui_pkg/hook/cmake_prefix_path.ps1'
+[0.798s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/c4_gui_pkg/hook/cmake_prefix_path.dsv'
+[0.798s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/c4_gui_pkg/hook/cmake_prefix_path.sh'
+[0.799s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib'
+[0.799s] Level 1:colcon.colcon_core.shell:create_environment_hook('c4_gui_pkg', 'ld_library_path_lib')
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/c4_gui_pkg/hook/ld_library_path_lib.ps1'
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/c4_gui_pkg/hook/ld_library_path_lib.dsv'
+[0.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/c4_gui_pkg/hook/ld_library_path_lib.sh'
+[0.801s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.801s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/pkgconfig/c4_gui_pkg.pc'
+[0.801s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/python3.10/site-packages'
+[0.802s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/c4_gui_pkg/package.ps1'
+[0.803s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/master26/ros_work/install/share/c4_gui_pkg/package.dsv'
+[0.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/c4_gui_pkg/package.sh'
+[0.805s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/c4_gui_pkg/package.bash'
+[0.805s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/c4_gui_pkg/package.zsh'
+[0.806s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/master26/ros_work/install/share/colcon-core/packages/c4_gui_pkg)
+[0.808s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4cv -- -j6 -l6
+[0.809s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_c4)
+[0.809s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake module files
+[0.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4cv': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4cv
+[0.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4
+[0.810s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake config files
+[0.811s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4', 'cmake_prefix_path')
+[0.811s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4/hook/cmake_prefix_path.ps1'
+[0.812s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4/hook/cmake_prefix_path.dsv'
+[0.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4/hook/cmake_prefix_path.sh'
+[0.813s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib'
+[0.813s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4', 'ld_library_path_lib')
+[0.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4/hook/ld_library_path_lib.ps1'
+[0.813s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4/hook/ld_library_path_lib.dsv'
+[0.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4/hook/ld_library_path_lib.sh'
+[0.814s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.814s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/pkgconfig/ros_c4.pc'
+[0.814s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/python3.10/site-packages'
+[0.815s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.815s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4/package.ps1'
+[0.816s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/master26/ros_work/install/share/ros_c4/package.dsv'
+[0.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4/package.sh'
+[0.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4/package.bash'
+[0.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4/package.zsh'
+[0.820s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/master26/ros_work/install/share/colcon-core/packages/ros_c4)
+[0.821s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4gameplay' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4gameplay -- -j6 -l6
+[0.822s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_c4arm)
+[0.823s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake module files
+[0.823s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/master26/ros_work/build/ros_c4gameplay': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4gameplay
+[0.824s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm
+[0.824s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake config files
+[0.825s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4arm', 'cmake_prefix_path')
+[0.825s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4arm/hook/cmake_prefix_path.ps1'
+[0.825s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4arm/hook/cmake_prefix_path.dsv'
+[0.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4arm/hook/cmake_prefix_path.sh'
+[0.826s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib'
+[0.826s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4arm', 'ld_library_path_lib')
+[0.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4arm/hook/ld_library_path_lib.ps1'
+[0.827s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4arm/hook/ld_library_path_lib.dsv'
+[0.827s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4arm/hook/ld_library_path_lib.sh'
+[0.828s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.828s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/pkgconfig/ros_c4arm.pc'
+[0.828s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/python3.10/site-packages'
+[0.828s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.828s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4arm/package.ps1'
+[0.829s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/master26/ros_work/install/share/ros_c4arm/package.dsv'
+[0.829s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4arm/package.sh'
+[0.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4arm/package.bash'
+[0.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4arm/package.zsh'
+[0.832s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/master26/ros_work/install/share/colcon-core/packages/ros_c4arm)
+[0.834s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_c4cv)
+[0.834s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake module files
+[0.835s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4cv
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake config files
+[0.837s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4cv', 'cmake_prefix_path')
+[0.837s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4cv/hook/cmake_prefix_path.ps1'
+[0.839s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4cv/hook/cmake_prefix_path.dsv'
+[0.840s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4cv/hook/cmake_prefix_path.sh'
+[0.842s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib'
+[0.842s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4cv', 'ld_library_path_lib')
+[0.843s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4cv/hook/ld_library_path_lib.ps1'
+[0.844s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4cv/hook/ld_library_path_lib.dsv'
+[0.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4cv/hook/ld_library_path_lib.sh'
+[0.844s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/pkgconfig/ros_c4cv.pc'
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/python3.10/site-packages'
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.845s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4cv/package.ps1'
+[0.846s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/master26/ros_work/install/share/ros_c4cv/package.dsv'
+[0.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4cv/package.sh'
+[0.847s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4cv/package.bash'
+[0.847s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4cv/package.zsh'
+[0.847s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/master26/ros_work/install/share/colcon-core/packages/ros_c4cv)
+[0.848s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_c4gameplay)
+[0.848s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake module files
+[0.849s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/master26/ros_work/build/ros_c4gameplay' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4gameplay
+[0.849s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install' for CMake config files
+[0.850s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4gameplay', 'cmake_prefix_path')
+[0.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4gameplay/hook/cmake_prefix_path.ps1'
+[0.851s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4gameplay/hook/cmake_prefix_path.dsv'
+[0.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4gameplay/hook/cmake_prefix_path.sh'
+[0.852s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib'
+[0.852s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_c4gameplay', 'ld_library_path_lib')
+[0.852s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4gameplay/hook/ld_library_path_lib.ps1'
+[0.852s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/master26/ros_work/install/share/ros_c4gameplay/hook/ld_library_path_lib.dsv'
+[0.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/master26/ros_work/install/share/ros_c4gameplay/hook/ld_library_path_lib.sh'
+[0.853s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.853s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/pkgconfig/ros_c4gameplay.pc'
+[0.853s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/lib/python3.10/site-packages'
+[0.853s] Level 1:colcon.colcon_core.environment:checking '/home/master26/ros_work/install/bin'
+[0.854s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4gameplay/package.ps1'
+[0.854s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/master26/ros_work/install/share/ros_c4gameplay/package.dsv'
+[0.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4gameplay/package.sh'
+[0.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4gameplay/package.bash'
+[0.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/master26/ros_work/install/share/ros_c4gameplay/package.zsh'
+[0.856s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/master26/ros_work/install/share/colcon-core/packages/ros_c4gameplay)
+[0.856s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.856s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.856s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.857s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.862s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.862s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.862s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.873s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.874s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/master26/ros_work/install/local_setup.ps1'
+[0.874s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/master26/ros_work/install/_local_setup_util_ps1.py'
+[0.876s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/master26/ros_work/install/setup.ps1'
+[0.876s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/master26/ros_work/install/local_setup.sh'
+[0.877s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/master26/ros_work/install/_local_setup_util_sh.py'
+[0.877s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/master26/ros_work/install/setup.sh'
+[0.878s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/master26/ros_work/install/local_setup.bash'
+[0.878s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/master26/ros_work/install/setup.bash'
+[0.879s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/master26/ros_work/install/local_setup.zsh'
+[0.880s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/master26/ros_work/install/setup.zsh'

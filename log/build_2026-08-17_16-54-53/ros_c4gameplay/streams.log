@@ -1,0 +1,24 @@
+[0.057s] Invoking command in '/home/master26/ros_work/build/ros_c4gameplay': CMAKE_PREFIX_PATH=/home/master26/ros_work/install:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4gameplay -- -j6 -l6
+[0.172s] Invoked command in '/home/master26/ros_work/build/ros_c4gameplay' returned '0': CMAKE_PREFIX_PATH=/home/master26/ros_work/install:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4gameplay -- -j6 -l6
+[0.187s] Invoking command in '/home/master26/ros_work/build/ros_c4gameplay': CMAKE_PREFIX_PATH=/home/master26/ros_work/install:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4gameplay
+[0.208s] -- Install configuration: ""
+[0.208s] -- Up-to-date: /home/master26/ros_work/install/lib/ros_c4gameplay/next_move.py
+[0.208s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/launch
+[0.208s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/launch/gameplay.launch.py
+[0.208s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/launch/gameplay.launch
+[0.208s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/package_run_dependencies/ros_c4gameplay
+[0.208s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/parent_prefix_path/ros_c4gameplay
+[0.209s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/environment/ament_prefix_path.sh
+[0.209s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/environment/ament_prefix_path.dsv
+[0.209s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/environment/path.sh
+[0.209s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/environment/path.dsv
+[0.210s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/local_setup.bash
+[0.211s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/local_setup.sh
+[0.211s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/local_setup.zsh
+[0.211s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/local_setup.dsv
+[0.211s] -- Installing: /home/master26/ros_work/install/share/ros_c4gameplay/package.dsv
+[0.211s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/packages/ros_c4gameplay
+[0.211s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/cmake/ros_c4gameplayConfig.cmake
+[0.211s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/cmake/ros_c4gameplayConfig-version.cmake
+[0.212s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4gameplay/package.xml
+[0.237s] Invoked command in '/home/master26/ros_work/build/ros_c4gameplay' returned '0': CMAKE_PREFIX_PATH=/home/master26/ros_work/install:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4gameplay

@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from ros_c4msgs/srv/PlaceCounter.srv
+// generated code does not contain a copyright notice
+
+#include "ros_c4msgs/msg/NextMove.idl"
+
+module ros_c4msgs {
+  module srv {
+    @verbatim (language="comment", text=
+      "PlaceCounter.srv")
+    struct PlaceCounter_Request {
+      ros_c4msgs::msg::NextMove next_move;
+    };
+    struct PlaceCounter_Response {
+      boolean success;
+    };
+  };
+};

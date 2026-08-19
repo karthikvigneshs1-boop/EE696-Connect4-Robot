@@ -1,0 +1,4 @@
+Invoking command in '/home/master26/ros_work/build/ros_c4arm': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+Invoking command in '/home/master26/ros_work/build/ros_c4arm': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm
+Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm

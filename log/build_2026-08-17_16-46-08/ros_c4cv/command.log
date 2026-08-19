@@ -1,0 +1,6 @@
+Invoking command in '/home/master26/ros_work/build/ros_c4cv': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/master26/ros_work/src/ros_c4cv -DCMAKE_INSTALL_PREFIX=/home/master26/ros_work/install
+Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/master26/ros_work/src/ros_c4cv -DCMAKE_INSTALL_PREFIX=/home/master26/ros_work/install
+Invoking command in '/home/master26/ros_work/build/ros_c4cv': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4cv -- -j6 -l6
+Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4cv -- -j6 -l6
+Invoking command in '/home/master26/ros_work/build/ros_c4cv': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4cv
+Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4cv

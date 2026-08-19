@@ -1,0 +1,4 @@
+source;share/ros_c4msgs/environment/ament_prefix_path.sh
+source;share/ros_c4msgs/environment/library_path.sh
+source;share/ros_c4msgs/environment/path.sh
+source;share/ros_c4msgs/environment/pythonpath.sh

@@ -1,0 +1,300 @@
+[0.019s] Invoking command in '/home/master26/ros_work/build/ros_c4msgs': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4msgs -- -j6 -l6
+[0.235s] [ 11%] Built target ros_c4msgs__rosidl_generator_c
+[0.243s] [ 12%] Built target ros_c4msgs__rs
+[0.310s] [ 23%] Built target ros_c4msgs__rosidl_typesupport_c
+[0.382s] [ 23%] Built target ament_cmake_python_copy_ros_c4msgs
+[0.393s] [ 35%] Built target ros_c4msgs__rosidl_typesupport_introspection_c
+[0.467s] [ 46%] Built target ros_c4msgs__rosidl_typesupport_fastrtps_c
+[0.532s] [ 47%] Built target ros_c4msgs__cpp
+[0.604s] [ 58%] Built target ros_c4msgs__rosidl_typesupport_fastrtps_cpp
+[0.669s] [ 70%] Built target ros_c4msgs__rosidl_typesupport_cpp
+[0.784s] [ 81%] Built target ros_c4msgs__rosidl_typesupport_introspection_cpp
+[0.821s] [ 81%] Built target ros_c4msgs
+[0.883s] running egg_info
+[0.938s] writing ros_c4msgs.egg-info/PKG-INFO
+[0.944s] [ 82%] Built target ros_c4msgs__py
+[0.944s] writing dependency_links to ros_c4msgs.egg-info/dependency_links.txt
+[0.948s] writing top-level names to ros_c4msgs.egg-info/top_level.txt
+[1.050s] reading manifest file 'ros_c4msgs.egg-info/SOURCES.txt'
+[1.052s] writing manifest file 'ros_c4msgs.egg-info/SOURCES.txt'
+[1.060s] [ 92%] Built target ros_c4msgs__rosidl_generator_py
+[1.126s] [ 92%] Built target ament_cmake_python_build_ros_c4msgs_egg
+[1.143s] [ 95%] Built target ros_c4msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.185s] [ 97%] Built target ros_c4msgs__rosidl_typesupport_c__pyext
+[1.191s] [100%] Built target ros_c4msgs__rosidl_typesupport_introspection_c__pyext
+[1.213s] Invoked command in '/home/master26/ros_work/build/ros_c4msgs' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4msgs -- -j6 -l6
+[1.238s] Invoking command in '/home/master26/ros_work/build/ros_c4msgs': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4msgs
+[1.250s] -- Install configuration: ""
+[1.253s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/rosidl_interfaces/ros_c4msgs
+[1.253s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs
+[1.254s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg
+[1.255s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/rosidl_generator_c__visibility_control.h
+[1.256s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/board_state.h
+[1.256s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail
+[1.260s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__functions.c
+[1.260s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__struct.h
+[1.261s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__functions.h
+[1.261s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__type_support.h
+[1.261s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__functions.c
+[1.261s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__functions.h
+[1.261s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__struct.h
+[1.261s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__functions.c
+[1.261s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__type_support.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__type_support.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__functions.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__functions.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__functions.c
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__type_support.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__struct.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__struct.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/arm_state.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/next_move.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/move_made.h
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv
+[1.262s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail
+[1.263s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__struct.h
+[1.263s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__functions.h
+[1.263s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__type_support.h
+[1.269s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__type_support.h
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__functions.h
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__functions.c
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__type_support.h
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__functions.c
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__struct.h
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__functions.h
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__functions.c
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__struct.h
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/get_next_move.h
+[1.270s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/get_counter_location.h
+[1.271s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/place_counter.h
+[1.271s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/library_path.sh
+[1.271s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/library_path.dsv
+[1.272s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_generator_c.so
+[1.272s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs
+[1.272s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg
+[1.273s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail
+[1.274s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__rosidl_typesupport_fastrtps_c.h
+[1.274s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__rosidl_typesupport_fastrtps_c.h
+[1.274s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__rosidl_typesupport_fastrtps_c.h
+[1.274s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__rosidl_typesupport_fastrtps_c.h
+[1.274s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.274s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv
+[1.275s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail
+[1.276s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__rosidl_typesupport_fastrtps_c.h
+[1.276s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__rosidl_typesupport_fastrtps_c.h
+[1.276s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__rosidl_typesupport_fastrtps_c.h
+[1.277s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_typesupport_fastrtps_c.so
+[1.277s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs
+[1.278s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg
+[1.279s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail
+[1.280s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__type_support.c
+[1.280s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__rosidl_typesupport_introspection_c.h
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__rosidl_typesupport_introspection_c.h
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__type_support.c
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__rosidl_typesupport_introspection_c.h
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__rosidl_typesupport_introspection_c.h
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__type_support.c
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__type_support.c
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv
+[1.281s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail
+[1.282s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__type_support.c
+[1.282s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__type_support.c
+[1.282s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__rosidl_typesupport_introspection_c.h
+[1.282s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__rosidl_typesupport_introspection_c.h
+[1.282s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__rosidl_typesupport_introspection_c.h
+[1.282s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__type_support.c
+[1.285s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_typesupport_introspection_c.so
+[1.293s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_typesupport_c.so
+[1.293s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs
+[1.296s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg
+[1.296s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/move_made.hpp
+[1.296s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail
+[1.303s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__traits.hpp
+[1.303s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__builder.hpp
+[1.304s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__builder.hpp
+[1.304s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__struct.hpp
+[1.304s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__type_support.hpp
+[1.304s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__traits.hpp
+[1.304s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__struct.hpp
+[1.304s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__builder.hpp
+[1.304s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__traits.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__traits.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__struct.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__struct.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__builder.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__type_support.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__type_support.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__type_support.hpp
+[1.309s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/board_state.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/next_move.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/arm_state.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__type_support.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__struct.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__builder.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__builder.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__traits.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__traits.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__traits.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__builder.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__struct.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__struct.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__type_support.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__type_support.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/get_next_move.hpp
+[1.310s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/get_counter_location.hpp
+[1.311s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/place_counter.hpp
+[1.311s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs
+[1.311s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg
+[1.311s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail
+[1.311s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__rosidl_typesupport_fastrtps_cpp.hpp
+[1.311s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/dds_fastrtps
+[1.315s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__rosidl_typesupport_fastrtps_cpp.hpp
+[1.316s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__rosidl_typesupport_fastrtps_cpp.hpp
+[1.317s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__rosidl_typesupport_fastrtps_cpp.hpp
+[1.317s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.317s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv
+[1.317s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail
+[1.318s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__rosidl_typesupport_fastrtps_cpp.hpp
+[1.318s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/dds_fastrtps
+[1.318s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__rosidl_typesupport_fastrtps_cpp.hpp
+[1.319s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__rosidl_typesupport_fastrtps_cpp.hpp
+[1.319s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.320s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs
+[1.320s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg
+[1.324s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail
+[1.324s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__type_support.cpp
+[1.324s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__rosidl_typesupport_introspection_cpp.hpp
+[1.324s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/arm_state__type_support.cpp
+[1.324s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/next_move__rosidl_typesupport_introspection_cpp.hpp
+[1.324s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__type_support.cpp
+[1.324s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/move_made__rosidl_typesupport_introspection_cpp.hpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__rosidl_typesupport_introspection_cpp.hpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/msg/detail/board_state__type_support.cpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__type_support.cpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__rosidl_typesupport_introspection_cpp.hpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_next_move__type_support.cpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__type_support.cpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/get_counter_location__rosidl_typesupport_introspection_cpp.hpp
+[1.326s] -- Up-to-date: /home/master26/ros_work/install/include/ros_c4msgs/ros_c4msgs/srv/detail/place_counter__rosidl_typesupport_introspection_cpp.hpp
+[1.328s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_typesupport_introspection_cpp.so
+[1.332s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_typesupport_cpp.so
+[1.332s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/pythonpath.sh
+[1.333s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/pythonpath.dsv
+[1.333s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs-0.1.0-py3.10.egg-info
+[1.334s] -- Installing: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs-0.1.0-py3.10.egg-info/dependency_links.txt
+[1.334s] -- Installing: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs-0.1.0-py3.10.egg-info/PKG-INFO
+[1.335s] -- Installing: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs-0.1.0-py3.10.egg-info/SOURCES.txt
+[1.344s] -- Installing: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs-0.1.0-py3.10.egg-info/top_level.txt
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/_ros_c4msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/__init__.py
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/ros_c4msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/__init__.py
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_arm_state.py
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_next_move.py
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_move_made_s.c
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_next_move_s.c
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_board_state.py
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_arm_state_s.c
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_board_state_s.c
+[1.344s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg/_move_made.py
+[1.345s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/ros_c4msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/_ros_c4msgs_s.ep.rosidl_typesupport_c.c
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/ros_c4msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv/_get_counter_location_s.c
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv/__init__.py
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv/_get_next_move.py
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv/_get_counter_location.py
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv/_place_counter.py
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv/_place_counter_s.c
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv/_get_next_move_s.c
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/_ros_c4msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.348s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/libros_c4msgs__rosidl_generator_py.so
+[1.407s] Listing '/home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs'...
+[1.407s] Listing '/home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/msg'...
+[1.407s] Listing '/home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/srv'...
+[1.412s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/ros_c4msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.416s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/ros_c4msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.417s] -- Up-to-date: /home/master26/ros_work/install/local/lib/python3.10/dist-packages/ros_c4msgs/ros_c4msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.419s] -- Up-to-date: /home/master26/ros_work/install/lib/libros_c4msgs__rosidl_generator_py.so
+[1.419s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/rust_packages/ros_c4msgs
+[1.420s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust
+[1.420s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/Cargo.toml
+[1.420s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/build.rs
+[1.420s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src
+[1.421s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src/msg
+[1.421s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src/msg/rmw.rs
+[1.421s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src/srv.rs
+[1.421s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src/msg.rs
+[1.421s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src/lib.rs
+[1.421s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src/srv
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/rust/src/srv/rmw.rs
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/ArmState.idl
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/BoardState.idl
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/MoveMade.idl
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/NextMove.idl
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetCounterLocation.idl
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetNextMove.idl
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/PlaceCounter.idl
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/ArmState.msg
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/BoardState.msg
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/MoveMade.msg
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/msg/NextMove.msg
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetCounterLocation.srv
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetCounterLocation_Request.msg
+[1.424s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetCounterLocation_Response.msg
+[1.425s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetNextMove.srv
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetNextMove_Request.msg
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/GetNextMove_Response.msg
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/PlaceCounter.srv
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/PlaceCounter_Request.msg
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/srv/PlaceCounter_Response.msg
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/package_run_dependencies/ros_c4msgs
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/parent_prefix_path/ros_c4msgs
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/ament_prefix_path.sh
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/ament_prefix_path.dsv
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/path.sh
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/environment/path.dsv
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/local_setup.bash
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/local_setup.sh
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/local_setup.zsh
+[1.426s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/local_setup.dsv
+[1.426s] -- Installing: /home/master26/ros_work/install/share/ros_c4msgs/package.dsv
+[1.427s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/packages/ros_c4msgs
+[1.427s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_generator_cExport.cmake
+[1.428s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_generator_cExport-noconfig.cmake
+[1.429s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.429s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.430s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.430s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.432s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_cExport.cmake
+[1.432s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.433s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_generator_cppExport.cmake
+[1.434s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.434s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.435s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.435s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.436s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_cppExport.cmake
+[1.436s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_generator_pyExport.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/export_ros_c4msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/rosidl_cmake-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgsConfig.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/cmake/ros_c4msgsConfig-version.cmake
+[1.439s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4msgs/package.xml
+[1.444s] Invoked command in '/home/master26/ros_work/build/ros_c4msgs' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4msgs

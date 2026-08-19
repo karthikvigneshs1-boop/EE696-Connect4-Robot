@@ -1,0 +1,59 @@
+[0.031s] Invoking command in '/home/master26/ros_work/build/ros_c4cv': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/master26/ros_work/src/ros_c4cv -DCMAKE_INSTALL_PREFIX=/home/master26/ros_work/install
+[0.187s] -- The C compiler identification is GNU 11.4.0
+[0.289s] -- The CXX compiler identification is GNU 11.4.0
+[0.301s] -- Detecting C compiler ABI info
+[0.451s] -- Detecting C compiler ABI info - done
+[0.480s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.482s] -- Detecting C compile features
+[0.483s] -- Detecting C compile features - done
+[0.487s] -- Detecting CXX compiler ABI info
+[0.620s] -- Detecting CXX compiler ABI info - done
+[0.633s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.633s] -- Detecting CXX compile features
+[0.634s] -- Detecting CXX compile features - done
+[0.637s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.465s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.639s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[1.647s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[1.752s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.766s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.788s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.816s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.859s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.985s] -- Found ros_c4msgs: 0.1.0 (/home/master26/ros_work/install/share/ros_c4msgs/cmake)
+[2.119s] -- Configuring done
+[2.129s] -- Generating done
+[2.135s] -- Build files have been written to: /home/master26/ros_work/build/ros_c4cv
+[2.157s] Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/master26/ros_work/src/ros_c4cv -DCMAKE_INSTALL_PREFIX=/home/master26/ros_work/install
+[2.158s] Invoking command in '/home/master26/ros_work/build/ros_c4cv': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4cv -- -j6 -l6
+[2.218s] Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4cv -- -j6 -l6
+[2.220s] Invoking command in '/home/master26/ros_work/build/ros_c4cv': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4cv
+[2.229s] -- Install configuration: ""
+[2.229s] -- Installing: /home/master26/ros_work/install/lib/ros_c4cv/test_yolo.py
+[2.232s] -- Installing: /home/master26/ros_work/install/lib/ros_c4cv/counter_locator.py
+[2.235s] -- Installing: /home/master26/ros_work/install/lib/ros_c4cv/display_board_state.py
+[2.236s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/launch
+[2.236s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/launch/run_detections.launch
+[2.236s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/launch/ros_c4cv.launch
+[2.237s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/launch/test_yolo.launch.py
+[2.238s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/launch/realsense.launch
+[2.238s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/launch/camera.launch
+[2.239s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/launch/test_yolo.launch
+[2.240s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/weights
+[2.240s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/weights/april16.pt
+[2.408s] -- Installing: /home/master26/ros_work/install/share/ament_index/resource_index/package_run_dependencies/ros_c4cv
+[2.408s] -- Installing: /home/master26/ros_work/install/share/ament_index/resource_index/parent_prefix_path/ros_c4cv
+[2.408s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/environment/ament_prefix_path.sh
+[2.408s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/environment/ament_prefix_path.dsv
+[2.408s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/environment/path.sh
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/environment/path.dsv
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/local_setup.bash
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/local_setup.sh
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/local_setup.zsh
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/local_setup.dsv
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/package.dsv
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ament_index/resource_index/packages/ros_c4cv
+[2.409s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/cmake/ros_c4cvConfig.cmake
+[2.410s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/cmake/ros_c4cvConfig-version.cmake
+[2.410s] -- Installing: /home/master26/ros_work/install/share/ros_c4cv/package.xml
+[2.413s] Invoked command in '/home/master26/ros_work/build/ros_c4cv' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4cv

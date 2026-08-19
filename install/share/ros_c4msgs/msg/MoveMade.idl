@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from ros_c4msgs/msg/MoveMade.msg
+// generated code does not contain a copyright notice
+
+#include "ros_c4msgs/msg/BoardState.idl"
+
+module ros_c4msgs {
+  module msg {
+    module MoveMade_Constants {
+      const string PLAYER1_MOVE = "PLAYER1_MOVE";
+      const string PLAYER2_MOVE = "PLAYER2_MOVE";
+    };
+    struct MoveMade {
+      string move_made;
+
+      ros_c4msgs::msg::BoardState board_state;
+    };
+  };
+};

@@ -1,0 +1,22 @@
+<launch>
+
+    <!-- starts arm for MoveIt control (also launches RViz) -->
+    <include file="$(find ros_c4arm)/launch/arm_moveit.launch"/>
+
+    <!-- starts the counter locator service -->
+    <node name="counter_locator"
+          pkg="ros_c4cv"
+          type="counter_locator.py"
+          output="screen"/>
+
+    <!-- Arduino dispenser not required -->
+    <!--
+    <node name="arduino_comm1"
+          pkg="rosserial_python"
+          type="serial_node.py"
+          output="screen">
+        <param name="port" value="/dev/ttyACM1"/>
+    </node>
+    -->
+
+</launch>

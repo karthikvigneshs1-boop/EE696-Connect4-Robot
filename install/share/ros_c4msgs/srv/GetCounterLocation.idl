@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from ros_c4msgs/srv/GetCounterLocation.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+
+module ros_c4msgs {
+  module srv {
+    module GetCounterLocation_Request_Constants {
+      const string RED = "red";
+      const string YELLOW = "yellow";
+    };
+    @verbatim (language="comment", text=
+      "GetCounterLocation.srv")
+    struct GetCounterLocation_Request {
+      string colour;
+    };
+    struct GetCounterLocation_Response {
+      geometry_msgs::msg::Point point;
+
+      boolean counter_found;
+    };
+  };
+};

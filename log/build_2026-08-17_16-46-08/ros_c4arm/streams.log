@@ -1,0 +1,59 @@
+[0.029s] Invoking command in '/home/master26/ros_work/build/ros_c4arm': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/master26/ros_work/src/ros_c4arm -DCMAKE_INSTALL_PREFIX=/home/master26/ros_work/install
+[0.132s] -- The C compiler identification is GNU 11.4.0
+[0.263s] -- The CXX compiler identification is GNU 11.4.0
+[0.282s] -- Detecting C compiler ABI info
+[0.468s] -- Detecting C compiler ABI info - done
+[0.496s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.496s] -- Detecting C compile features
+[0.496s] -- Detecting C compile features - done
+[0.501s] -- Detecting CXX compiler ABI info
+[0.670s] -- Detecting CXX compiler ABI info - done
+[0.694s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.694s] -- Detecting CXX compile features
+[0.694s] -- Detecting CXX compile features - done
+[0.709s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.532s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.722s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[1.728s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.799s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.813s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.832s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.854s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.890s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.967s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.993s] -- Found ros_c4msgs: 0.1.0 (/home/master26/ros_work/install/share/ros_c4msgs/cmake)
+[2.133s] -- Configuring done
+[2.140s] -- Generating done
+[2.148s] -- Build files have been written to: /home/master26/ros_work/build/ros_c4arm
+[2.168s] Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/master26/ros_work/src/ros_c4arm -DCMAKE_INSTALL_PREFIX=/home/master26/ros_work/install
+[2.170s] Invoking command in '/home/master26/ros_work/build/ros_c4arm': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+[2.231s] Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+[2.232s] Invoking command in '/home/master26/ros_work/build/ros_c4arm': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm
+[2.244s] -- Install configuration: ""
+[2.244s] -- Installing: /home/master26/ros_work/install/lib/ros_c4arm/place_counter.py
+[2.244s] -- Installing: /home/master26/ros_work/install/lib/ros_c4arm/counter_picker.py
+[2.246s] -- Installing: /home/master26/ros_work/install/lib/ros_c4arm/full_testing_reliability.py
+[2.249s] -- Installing: /home/master26/ros_work/install/lib/ros_c4arm/pick_testing_reliability.py
+[2.256s] -- Installing: /home/master26/ros_work/install/lib/ros_c4arm/place_testing_reliability.py
+[2.261s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/launch
+[2.261s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/launch/arm_moveit.launch
+[2.268s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/launch/arm.launch
+[2.272s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/launch/testing_setup.launch
+[2.276s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/launch/testing-arm.launch
+[2.279s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/launch/octomap_server.launch
+[2.283s] -- Installing: /home/master26/ros_work/install/share/ament_index/resource_index/package_run_dependencies/ros_c4arm
+[2.283s] -- Installing: /home/master26/ros_work/install/share/ament_index/resource_index/parent_prefix_path/ros_c4arm
+[2.284s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/environment/ament_prefix_path.sh
+[2.284s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/environment/ament_prefix_path.dsv
+[2.285s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/environment/path.sh
+[2.285s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/environment/path.dsv
+[2.285s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/local_setup.bash
+[2.285s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/local_setup.sh
+[2.285s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/local_setup.zsh
+[2.286s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/local_setup.dsv
+[2.286s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/package.dsv
+[2.286s] -- Installing: /home/master26/ros_work/install/share/ament_index/resource_index/packages/ros_c4arm
+[2.286s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/cmake/ros_c4armConfig.cmake
+[2.286s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/cmake/ros_c4armConfig-version.cmake
+[2.287s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/package.xml
+[2.289s] Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': LD_LIBRARY_PATH=/home/master26/ros_work/install/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm

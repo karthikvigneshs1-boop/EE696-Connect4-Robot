@@ -1,0 +1,2 @@
+
+ros_c4msgs/NextMove next_move

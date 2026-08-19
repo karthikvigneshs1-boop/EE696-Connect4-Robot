@@ -1,0 +1,4 @@
+<launch>
+    <!-- Python MCTS AI Engine Service -->
+    <node name="next_move" pkg="ros_c4gameplay" type="next_move.py" output="screen"/>
+</launch>

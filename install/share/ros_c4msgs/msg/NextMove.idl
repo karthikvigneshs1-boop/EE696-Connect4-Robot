@@ -1,0 +1,12 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from ros_c4msgs/msg/NextMove.msg
+// generated code does not contain a copyright notice
+
+
+module ros_c4msgs {
+  module msg {
+    struct NextMove {
+      uint8 next_move;
+    };
+  };
+};

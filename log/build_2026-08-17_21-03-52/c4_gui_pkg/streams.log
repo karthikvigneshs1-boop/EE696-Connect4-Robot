@@ -1,0 +1,30 @@
+[0.043s] Invoking command in '/home/master26/ros_work/build/c4_gui_pkg': /usr/bin/cmake --build /home/master26/ros_work/build/c4_gui_pkg -- -j6 -l6
+[0.195s] Invoked command in '/home/master26/ros_work/build/c4_gui_pkg' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/c4_gui_pkg -- -j6 -l6
+[0.202s] Invoking command in '/home/master26/ros_work/build/c4_gui_pkg': /usr/bin/cmake --install /home/master26/ros_work/build/c4_gui_pkg
+[0.311s] -- Install configuration: ""
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/lib/c4_gui_pkg/test_double.py
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/lib/c4_gui_pkg/c4_gui_node.py
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/launch
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/launch/gui.launch.py
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/launch/__pycache__
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/launch/__pycache__/gui.launch.cpython-310.pyc
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/launch/gui.launch
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/ui
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/ui/my_gui.ui
+[0.315s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/ui/actual.ui
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/package_run_dependencies/c4_gui_pkg
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/parent_prefix_path/c4_gui_pkg
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/environment/ament_prefix_path.sh
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/environment/ament_prefix_path.dsv
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/environment/path.sh
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/environment/path.dsv
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/local_setup.bash
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/local_setup.sh
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/local_setup.zsh
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/local_setup.dsv
+[0.316s] -- Installing: /home/master26/ros_work/install/share/c4_gui_pkg/package.dsv
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/packages/c4_gui_pkg
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/cmake/c4_gui_pkgConfig.cmake
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/cmake/c4_gui_pkgConfig-version.cmake
+[0.316s] -- Up-to-date: /home/master26/ros_work/install/share/c4_gui_pkg/package.xml
+[0.331s] Invoked command in '/home/master26/ros_work/build/c4_gui_pkg' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/c4_gui_pkg

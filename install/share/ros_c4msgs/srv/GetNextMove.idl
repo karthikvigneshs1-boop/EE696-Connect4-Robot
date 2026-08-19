@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from ros_c4msgs/srv/GetNextMove.srv
+// generated code does not contain a copyright notice
+
+#include "ros_c4msgs/msg/MoveMade.idl"
+#include "ros_c4msgs/msg/NextMove.idl"
+
+module ros_c4msgs {
+  module srv {
+    @verbatim (language="comment", text=
+      "GetNextMove.srv")
+    struct GetNextMove_Request {
+      ros_c4msgs::msg::MoveMade move_made;
+    };
+    struct GetNextMove_Response {
+      ros_c4msgs::msg::NextMove next_move;
+    };
+  };
+};

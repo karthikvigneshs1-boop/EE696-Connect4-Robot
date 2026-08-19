@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from ros_c4msgs/msg/ArmState.msg
+// generated code does not contain a copyright notice
+
+
+module ros_c4msgs {
+  module msg {
+    module ArmState_Constants {
+      const string ACTIVE = "ACTIVE";
+      const string IDLE = "IDLE";
+    };
+    struct ArmState {
+      string status;
+    };
+  };
+};

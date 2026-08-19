@@ -1,0 +1,20 @@
+[
+    {
+        "counter_colours": "yellow"
+    },
+    {
+        "column": 0,
+        "result": "partial failure",
+        "reason": "counter fell short of board"
+    },
+    {
+        "column": 1,
+        "result": "failure",
+        "reason": "counter fell long of board"
+    },
+    {
+        "column": 2,
+        "result": "failure",
+        "reason": "counter fell long of board"
+    }
+]

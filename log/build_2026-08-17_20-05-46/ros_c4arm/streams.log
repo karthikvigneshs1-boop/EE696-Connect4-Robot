@@ -1,0 +1,32 @@
+[0.017s] Invoking command in '/home/master26/ros_work/build/ros_c4arm': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+[0.067s] Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': /usr/bin/cmake --build /home/master26/ros_work/build/ros_c4arm -- -j6 -l6
+[0.071s] Invoking command in '/home/master26/ros_work/build/ros_c4arm': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm
+[0.080s] -- Install configuration: ""
+[0.080s] -- Up-to-date: /home/master26/ros_work/install/lib/ros_c4arm/open_manipulator_driver.py
+[0.080s] -- Up-to-date: /home/master26/ros_work/install/lib/ros_c4arm/place_counter.py
+[0.080s] -- Up-to-date: /home/master26/ros_work/install/lib/ros_c4arm/counter_picker.py
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/lib/ros_c4arm/full_testing_reliability.py
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/lib/ros_c4arm/pick_testing_reliability.py
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/lib/ros_c4arm/place_testing_reliability.py
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/launch
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/launch/arm_moveit.launch
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/launch/arm.launch
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/launch/testing_setup.launch
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/launch/testing-arm.launch
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/launch/octomap_server.launch
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/package_run_dependencies/ros_c4arm
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/parent_prefix_path/ros_c4arm
+[0.081s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/environment/ament_prefix_path.sh
+[0.082s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/environment/ament_prefix_path.dsv
+[0.083s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/environment/path.sh
+[0.083s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/environment/path.dsv
+[0.083s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/local_setup.bash
+[0.084s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/local_setup.sh
+[0.084s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/local_setup.zsh
+[0.084s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/local_setup.dsv
+[0.084s] -- Installing: /home/master26/ros_work/install/share/ros_c4arm/package.dsv
+[0.084s] -- Up-to-date: /home/master26/ros_work/install/share/ament_index/resource_index/packages/ros_c4arm
+[0.084s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/cmake/ros_c4armConfig.cmake
+[0.084s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/cmake/ros_c4armConfig-version.cmake
+[0.084s] -- Up-to-date: /home/master26/ros_work/install/share/ros_c4arm/package.xml
+[0.114s] Invoked command in '/home/master26/ros_work/build/ros_c4arm' returned '0': /usr/bin/cmake --install /home/master26/ros_work/build/ros_c4arm

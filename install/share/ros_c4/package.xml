@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ros_c4</name>
+  <version>0.1.0</version>
+  <description>Main Controller &amp; Orchestration Package for Connect Four System</description>
+  <maintainer email="user@todo.todo">User</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>ros_c4msgs</depend>
+  <depend>ros_c4arm</depend>
+  <depend>ros_c4cv</depend>
+  <depend>ros_c4gameplay</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
